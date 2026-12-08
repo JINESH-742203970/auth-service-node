@@ -5,3 +5,6 @@ nvm install 22.10.0
 npx tsc --init
 
 npx prettier . --write
+
+npx eslint . --fix
+npx eslint . --check
