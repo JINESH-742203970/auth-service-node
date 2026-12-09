@@ -10,7 +10,7 @@ export default defineConfig({
         js.configs.recommended,
         tseslint.configs.recommended,
         ...tseslint.configs.recommendedTypeChecked,
-        { ignores: ['dist', 'node_modules','eslint.config.mjs'] },
+        { ignores: ['dist', 'node_modules', 'eslint.config.mjs','jest.config.js'] },
         {
             languageOptions: {
                 parserOptions: {
