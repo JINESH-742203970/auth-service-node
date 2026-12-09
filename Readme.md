@@ -8,3 +8,9 @@ npx prettier . --write
 
 npx eslint . --fix
 npx eslint . --check
+
+
+npm install --save-dev husky
+npx husky init
+
+npm i dotenv

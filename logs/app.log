@@ -1,0 +1,40 @@
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:33:21.255Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:33:21.259Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:33:21.261Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:34:30.395Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:34:30.397Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:34:30.398Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:34:30.400Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:34:30.399Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:34:30.400Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:34:35.058Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:34:35.061Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:34:35.061Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:34:35.063Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:34:39.047Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:34:39.052Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:34:39.054Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:39:21.380Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:39:21.385Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:39:21.388Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:39:28.002Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:39:28.006Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:39:28.008Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:58:27.349Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:58:27.353Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:58:27.355Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:58:39.015Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:58:39.019Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:58:39.020Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:58:40.319Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:58:40.322Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:58:40.325Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:58:44.879Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:58:44.882Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:58:44.883Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:58:47.207Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:58:47.210Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:58:47.213Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:58:53.558Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:58:53.561Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:58:53.563Z"}

@@ -1,0 +1,3 @@
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T08:33:12.267Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T08:33:12.271Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T08:33:12.272Z"}

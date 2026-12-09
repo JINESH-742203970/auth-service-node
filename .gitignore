@@ -1,3 +1,2 @@
 node_modules/
-
-npm install --save-dev eslint @eslint/js typescript typescript-eslint
+dist/
