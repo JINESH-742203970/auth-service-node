@@ -104,3 +104,6 @@
 {"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-09T11:41:26.923Z"}
 {"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-09T11:41:26.926Z"}
 {"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-09T11:41:26.927Z"}
+{"level":"warn","message":"testing warning","serviceName":"auth-service","timestamp":"2026-12-10T11:35:10.671Z"}
+{"level":"error","message":"error ","serviceName":"auth-service","timestamp":"2026-12-10T11:35:10.714Z"}
+{"level":"info","message":"Server Listening on port","port":"5555","serviceName":"auth-service","timestamp":"2026-12-10T11:35:10.732Z"}
