@@ -1,2 +1,6 @@
 dist
 coverage
+build
+tsconfig.json
+pckage.json
+package.lock.json

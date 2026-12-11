@@ -52,18 +52,14 @@ if container is running in detached mode:
 docker ps
 docker stop <containerId>
 
-
-
 docker run --name some-postgres -e POSTGRES_USER=root -e POSTGRES_PASSWORD=root -v pgdata:/var/lib/postgresql/data -p 5432:5432 -d postgres
 docker run --name some-postgres -e POSTGRES_USER=root -e POSTGRES_PASSWORD=root -v pgdata18:/var/lib/postgresql -p 5432:5432 -d postgres:18
 
 docker exec it some-postgress psql -U postgres
 
-
 some-postgress :container name we can give container Id
 psql:password
 postgres:user
-
 
 what is typeORm
 typeORM supports both activeRecord and DataMapper
@@ -71,3 +67,4 @@ typeORM supports both activeRecord and DataMapper
 npm install typeORM --save
 npm install reflect-metadata --save
 npm install pg --save
+npx typeorm init --database postgres

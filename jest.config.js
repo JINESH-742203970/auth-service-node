@@ -1,11 +1,13 @@
-const { createDefaultPreset } = require('ts-jest')
+import { createDefaultEsmPreset } from 'ts-jest'
 
-const tsJestTransformCfg = createDefaultPreset().transform
+const presetConfig = createDefaultEsmPreset()
 
-/** @type {import("jest").Config} **/
 export default {
-    testEnvironment: 'node',
-    transform: {
-        ...tsJestTransformCfg,
-    },
+  ...presetConfig,
+
+  testEnvironment: 'node',
+
+  moduleNameMapper: {
+    '^(\\.{1,2}/.*)\\.js$': '$1',
+  },
 }
