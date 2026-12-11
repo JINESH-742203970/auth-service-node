@@ -5,6 +5,7 @@ import express, {
     type Response,
 } from 'express'
 import logger from './config/logger.js'
+import 'reflect-metadata'
 import createHttpError, { HttpError } from 'http-errors'
 const app = express()
 // app.get('/', async (req, res,next) => {
